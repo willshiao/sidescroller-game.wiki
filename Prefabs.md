@@ -19,13 +19,15 @@ The **Hero** Object!
 Controllable with keyboard inputs (controls on HeroController.cs).
 Experiences all the physics, has a health counter.
 Has a tiny rectangular box collider for his body, *which can be weird sometimes*.
-Attack is done by enabling and disable colliders on a child object based on the current sprite of his animation (Animator).  *This should probably be changed to a Raycast or OverlapArea call, for speed and to make body collider larger*
+Attack is done by enabling and disabling colliders on a child object based on the current sprite of his animation (Animator).  *This should probably be changed to a Raycast or OverlapArea call, for speed and to make body collider larger*.
 
 ## GameData
 This the **GameData** object contains the Game's data and a display overlay.
 **This should be used with the Main Camera Prefab to create the view of the game scene.**
 The top parent contains a script mainly to control the scenes that are loaded.
 **GameData** has a child Canvas with stock settings. **You will have to assign your scene's Main Camera object to Canvas / Event Camera**
+
+
 Within the Canvas..
 - ScoreText :  the text object that is displaying the score
 - EventSystem : used for handling events on the UI
