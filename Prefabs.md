@@ -3,10 +3,11 @@
 This section describes the prefab assets (Assets/Prefabs) and their current development state. It will be updated intermittently.  Drag these into a new or existing scene to try them out.
 
 ## Bat
-An Enemy **Bat** object.  
+An Enemy **Bat** object, with a Kinematic Rigidbody2D.
 Typically follows the **Hero** (will print error log if can't find him)
 Have a chance to do something random (left, right, idle) for a couple seconds, at a random time but at most it is 5 seconds.  
 Attack is a melee attack *(with no animation for no)*.  A short ray is cast in the direction the bat is facing to detect if the player is hit or not.
+Similarly, a ray is cast to detect walls to prevent the **Bat** from glitch running into walls.
 *Currently does not experience gravity and cannot navigate along the Y axis.*
 When damaged, **Bat** instantiates damage numbers above its head via a child **CombatTextCanvas**. **This canvas object may need to be assigned to the camera on your scene**.
 
