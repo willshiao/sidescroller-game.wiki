@@ -17,8 +17,8 @@ This is currently referenced on the **Bat** Prefab.
 ## DumplingHero
 The **Hero** Object!
 Controllable with keyboard inputs (controls on HeroController.cs).
-Experiences all the physics, had a health counter.
-Has a tiny rectangular box collider for his body, which can be weird sometimes.
+Experiences all the physics, has a health counter.
+Has a tiny rectangular box collider for his body, *which can be weird sometimes*.
 Attack is done by enabling and disable colliders on a child object based on the current sprite of his animation (Animator).  *This should probably be changed to a Raycast or OverlapArea call, for speed and to make body collider larger*
 
 ## GameData
