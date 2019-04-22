@@ -1,5 +1,7 @@
 ### Prefabs
 
+This section describes the prefab assets (Assets/Prefabs) and their current development state. It will be updated intermittently.  Drag these into a new or existing scene to try them out.
+
 ## Bat
 An Enemy **Bat** object.  
 Typically follows the **Hero** (will print error log if can't find him)
